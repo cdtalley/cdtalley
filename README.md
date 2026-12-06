@@ -1,24 +1,21 @@
 # Drake Talley
 
-Senior Data Scientist and AI/ML Engineer in Atlanta. I build production ML and LLM systems for Fortune 500 banks and telecom carriers.
+Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM agents, RAG, machine learning, and the data pipelines under them, from discovery through handoff. 9 years in data, 6+ in data science and AI.
 
-**Enterprise end clients, through Infosys (2022 to 2024):** Morgan Stanley · U.S. Bank · Wells Fargo · Verizon · Lumen
+[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · [PrismBase AI](https://www.prismbase.ai)
 
-[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · drake.talley.ai@gmail.com
+## What I build
 
-## Client work
-
-| Client | What I built | Scale |
+| Capability | Production work | Result |
 |---|---|---|
-| **Morgan Stanley** | RAG document search on LangChain, GPT and BigQuery. Chunk size, overlap and retrieval depth tuned against the client's labeled query set. | Millions of financial documents |
-| **U.S. Bank** | Fraud models (anomaly detection plus supervised classification) deployed on the live payment scoring path, tuned with the bank's fraud and ops teams. | Live, high-volume payments |
-| **Verizon** | Led the offshore data science team. Models on network, telemetry and hardware data fed the monthly chaos-engineering report and its executive briefing. | 8-person team |
-| **Lumen** | Fulfillment-risk and next-best-action models on the order-fulfillment path. | Order-fulfillment path |
-| **Wells Fargo** | Quality-control review of Digital Analytics work against quality and compliance standards. | QC review |
-| **Federal fraud program** (CyberData Technologies) | Fraud models moved from SAS to Python, with Spark, Kafka and Databricks pipelines under federal security requirements. | 20 TB+, detection accuracy up 30% |
-| **Higher-education client** (PrismBase AI) | Churn model stalled on a "not enough data" verdict. Found the target leak, rebuilt prediction-time features. [Write-up](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485) | 0.81 test AUC |
-| **Biotech client** (PrismBase AI) | Real-time LC-MS fleet monitor scoring instruments from rolling TIC CV% and intensity, with Thermo .raw replay. | Built in about a month |
-| **Oil and gas operator** (PrismBase AI) | Google ADK agent that turns field text, speech and photos into WellView records. Engineering complete, deploying on Google Cloud. | Sole engineer |
+| **LLM and RAG systems** | RAG document search over millions of financial documents in a regulated bank, with chunking and retrieval depth tuned against a labeled query set | Millions of documents searchable |
+| **AI agents** | A multimodal Google ADK agent that turns field text, speech and photos into structured well records, built as sole engineer | Engineering complete, deploying on GCP |
+| **Fraud and risk ML** | Fraud models moved from SAS to Python on Spark and Databricks under federal security requirements; bank fraud models on a live payment scoring path | Detection accuracy up 30% on 20 TB+ |
+| **Real-time monitoring** | A live LC-MS instrument fleet monitor scoring health from rolling TIC CV% and intensity, with raw-file replay | Built in about a month |
+| **Predictive ML that survives production** | A churn model stalled on a "not enough data" verdict: found the target leak and rebuilt prediction-time features ([write-up](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485)) | 0.81 test AUC |
+| **IoT and telemetry analytics** | Network, telemetry and hardware models feeding monthly chaos-engineering reports and the executive briefing; led an 8-person offshore team | Infrastructure resilience reporting |
+
+Industries: finance and banking, telecom, federal, biotech, energy, higher education, real estate tech.
 
 Production context: at SentriLock (2022 to 2025) I was lead data scientist on 2.5 TB+ of IoT lockbox data. I cut cloud cost 50%, and the device-health models I worked on cut failures 80% and downtime 35%.
 
