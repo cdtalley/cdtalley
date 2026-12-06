@@ -1,41 +1,48 @@
 # Drake Talley
 
-Senior data scientist and AI/ML engineer. Founder of [PrismBase AI](https://www.prismbase.ai).
+Senior Data Scientist and AI/ML Engineer in Atlanta. I build production ML and LLM systems for Fortune 500 banks and telecom carriers.
 
-I build production ML and LLM systems end to end: the data pipelines under them, the models, the services that serve them, and the evaluation that proves they work. Nine years in data, six-plus in data science and AI, across public health, federal fraud, banking, telecom, real estate IoT, higher education and biotech. The thread through all of it: a model is only as good as the data behind it, so I check where every feature comes from before I trust a metric.
+**Enterprise end clients, through Infosys (2022 to 2024):** Morgan Stanley · U.S. Bank · Wells Fargo · Verizon · Lumen
 
-**[draketalley.ai](https://www.draketalley.ai)** · **[prismbase.ai](https://www.prismbase.ai)** · **[LinkedIn](https://www.linkedin.com/in/drake-talley)** · **[Medium](https://medium.com/@cdraket)**
+[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · drake.talley.ai@gmail.com
 
-## Career
+## Client work
 
-**Public health data (2017–2020).** I started as a data analyst at the Georgia Department of Public Health, replacing manual reporting with Python and SQL (30% faster reporting cycles) on HIPAA-protected data used by program staff and leadership.
+| Client | What I built | Scale |
+|---|---|---|
+| **Morgan Stanley** | RAG document search on LangChain, GPT and BigQuery. Chunk size, overlap and retrieval depth tuned against the client's labeled query set. | Millions of financial documents |
+| **U.S. Bank** | Fraud models (anomaly detection plus supervised classification) deployed on the live payment scoring path, tuned with the bank's fraud and ops teams. | Live, high-volume payments |
+| **Verizon** | Led the offshore data science team. Models on network, telemetry and hardware data fed the monthly chaos-engineering report and its executive briefing. | 8-person team |
+| **Lumen** | Fulfillment-risk and next-best-action models on the order-fulfillment path. | Order-fulfillment path |
+| **Wells Fargo** | Quality-control review of Digital Analytics work against quality and compliance standards. | QC review |
+| **Federal fraud program** (CyberData Technologies) | Fraud models moved from SAS to Python, with Spark, Kafka and Databricks pipelines under federal security requirements. | 20 TB+, detection accuracy up 30% |
+| **Higher-education client** (PrismBase AI) | Churn model stalled on a "not enough data" verdict. Found the target leak, rebuilt prediction-time features. [Write-up](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485) | 0.81 test AUC |
+| **Biotech client** (PrismBase AI) | Real-time LC-MS fleet monitor scoring instruments from rolling TIC CV% and intensity, with Thermo .raw replay. | Built in about a month |
+| **Oil and gas operator** (PrismBase AI) | Google ADK agent that turns field text, speech and photos into WellView records. Engineering complete, deploying on Google Cloud. | Sole engineer |
 
-**Federal fraud detection (2021–2022).** At CyberData Technologies I moved fraud models from SAS to Python and built Spark, Kafka and Databricks pipelines for a 20 TB+ federal environment, raising detection accuracy 30% under federal security requirements.
+Production context: at SentriLock (2022 to 2025) I was lead data scientist on 2.5 TB+ of IoT lockbox data. I cut cloud cost 50%, and the device-health models I worked on cut failures 80% and downtime 35%.
 
-**Real estate IoT.** As lead data scientist on 2.5 TB+ of production data, I worked across IoT device telemetry, access-event time series and geospatial real estate data, built predictive maintenance and risk models for the lockbox fleet, and replaced one-off notebooks with a company-wide Vertex AI train, evaluate and deploy path that cut model rollout time 30%. At **SentriLock** (2022–2025), my data science work on IoT device telemetry and access-event data delivered **50% lower cloud cost, 80% fewer failures, and 35% less downtime.**
+## Selected systems
 
-**Banking and telecom consulting via Infosys (2022–2024, concurrent).** I built RAG document search on LangChain, GPT and BigQuery for Morgan Stanley and tuned chunking and retrieval against a labeled query set, deployed fraud models on US Bank's live payment scoring path, and built fulfillment-risk models for Lumen. At Verizon I led an 8-person offshore data science team whose models on network, telemetry and hardware data fed monthly chaos-engineering reports on infrastructure resilience.
+Open-source builds. Every number below comes from synthetic data, mock providers or a demo database, and each README states its limits.
 
-**Higher education and biotech, PrismBase AI (2026–present).** For a higher-education client I took over a churn and outreach model stalled at "not enough data," found the target leakage, rebuilt prediction-time features and reached 0.81 test AUC. I wrote up the leakage pattern (an `exit_date` feature that only exists after a customer leaves) in [The Model Wasn't Broken. The Features Were.](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485) For a biotech client I built a real-time monitoring system for a live fleet of LC-MS lab instruments in about a month: interpretable scoring from rolling signal stability and intensity, a fleet dashboard with about a 1-second refresh, and raw-file replay for offline review. AI coding tools let me design and ship whole systems at that pace; the judgment about the data stays mine.
+| Repo | What it does | Measured result (synthetic) |
+|---|---|---|
+| [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) | CI gate for tool-using agents: golden tool-call checks plus a calibrated LLM judge | 3 of 3 simulated regressions caught |
+| [pit-feature-store](https://github.com/cdtalley/pit-feature-store) | Point-in-time joins on event and arrival time, with a training-serving skew detector | Leaky join 0.971 offline vs 0.501 served; point-in-time 0.825 both |
+| [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) | Drift detection, shadow scoring and a confidence-interval promotion gate | 0 false alarms in 1,055 days; p-value-only KS raised 345 |
+| [llm-gateway](https://github.com/cdtalley/llm-gateway) | Cost routing, semantic cache, PII redaction and provider failover in front of LLM APIs | Outage success 8.2% without breaker, 98.7% with it |
+| [governed-text2sql](https://github.com/cdtalley/governed-text2sql) | LLM-written SQL parsed, allowlisted and run on a read-only connection | 0 of 66 injection attempts caused harm |
+| [predictive-maintenance-dispatch](https://github.com/cdtalley/predictive-maintenance-dispatch) | Remaining-useful-life model feeding a Google ADK dispatch agent | 99.8% of work orders carried the right skill |
+| [leakage-audit](https://github.com/cdtalley/leakage-audit) | Library and CLI for target, temporal and post-outcome leakage | 4 of 4 planted leaks, 0 false alarms |
+| [Student-Prediction](https://github.com/cdtalley/Student-Prediction) | Retention and lead scoring with a published leakage fix | Lead AUC 1.000 to 0.78 after the fix |
+| [DocuMind](https://github.com/cdtalley/DocuMind) | Local-first RAG on FastAPI, Chroma and Ollama with enforced citations | 53 tests, 21 RAG regression cases |
+| [iot-incident-agent](https://github.com/cdtalley/iot-incident-agent) | Workload-aware anomaly detection and a triage agent for device telemetry | 30 of 30 faults, 0 false alarms |
 
-## Featured repositories
+Also: [Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio), [PrismLens](https://github.com/cdtalley/PrismLens), [mcp-connect-starter](https://github.com/cdtalley/mcp-connect-starter).
 
-| Repo | What it shows |
-|---|---|
-| **[DocuMind](https://github.com/cdtalley/DocuMind)** | Local-first RAG (FastAPI, Chroma, Ollama, Next.js) with structured citations, two indexed libraries and a measured ablation of baseline, FLARE-style, HyDE and multi-query retrieval. |
-| **[Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio)** | Multi-agent app on Google ADK (Gemini or local Ollama): tool-grounded answers, least-privilege tool partitions, and golden-trajectory evals in CI. |
-| **[leakage-audit](https://github.com/cdtalley/leakage-audit)** | Library and CLI that flags target, temporal and post-outcome leakage in tabular data, built from the churn-model incident above. |
-| **[iot-incident-agent](https://github.com/cdtalley/iot-incident-agent)** | Seasonal and workload-aware anomaly detection for IoT telemetry, a tool-grounded triage agent and a synthetic-fleet benchmark. |
-| **[Student-Prediction](https://github.com/cdtalley/Student-Prediction)** | Lead scoring and student retention on synthetic enrollment data. Audited, found post-outcome features and resampling before the split, fixed both and published the before and after numbers (lead AUC 1.000 to 0.78, retention 0.83 to 0.74). |
-| **[PrismLens](https://github.com/cdtalley/PrismLens)** | RAG evaluation CLI: claim-level hallucination rate, retrieval precision and citation accuracy with LLM-as-judge, runs locally. |
-| **[MCP Connect Starter](https://github.com/cdtalley/mcp-connect-starter)** | MCP server starter with read-only SQL enforced twice, per-tool scopes, PII redaction and audit logs. |
+## Stack
 
-## Skills and tools
+Python, SQL, PySpark, XGBoost, LightGBM, PyTorch, SHAP · LangGraph, LangChain, Google ADK, MCP, Ollama · Databricks, Spark, Kafka, BigQuery, PostgreSQL · Vertex AI Pipelines, Azure ML, Docker, GitHub Actions, FastAPI
 
-- **ML and data science:** XGBoost, LightGBM, scikit-learn, PyTorch, anomaly detection, time series, geospatial features, SHAP, drift monitoring, leakage auditing
-- **LLMs and agents:** RAG, retrieval evaluation, LLM-as-judge, LangGraph, LangChain, Google ADK, MCP, Ollama
-- **Data engineering:** Spark, Databricks, Kafka, BigQuery, SQL, PostgreSQL, Redis
-- **MLOps and platform:** Vertex AI Pipelines, Cloud Composer, Azure ML, Docker, GitHub Actions, FastAPI
-- **Trust and governance:** data provenance, PII redaction, RBAC, audit trails, HIPAA
-
-Based in the Atlanta area. Open to remote data science, AI/ML engineering, data engineering and forward-deployed roles.
+Open to senior data science and AI/ML engineering roles, and contract work through [PrismBase AI](https://www.prismbase.ai).
