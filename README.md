@@ -9,7 +9,7 @@ Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM 
 - **Measure the judge before trusting it.** An uncalibrated LLM judge is an unvalidated model in the release path. [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) picks its threshold on one labeled split and reports Cohen's kappa on the other, because raw agreement doesn't correct for chance.
 - **Governed by construction.** LLM-written SQL is parsed and allowlisted before it runs on a read-only connection ([governed-text2sql](https://github.com/cdtalley/governed-text2sql)).
 
-[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · [PrismBase AI](https://www.prismbase.ai)
+[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [X](https://x.com/DrakeTalleyAI) · [Medium](https://medium.com/@cdraket) · [PrismBase AI](https://www.prismbase.ai)
 
 ## What I build
 
