@@ -4,6 +4,8 @@ Senior data scientist and AI/ML engineer. Founder of [PrismBase AI](https://www.
 
 Nine years in data, six-plus in DS/ML/AI. I ship production systems — pipelines, model training and serving, RAG, and multi-agent workflows — and I care whether you can trust the data and check the work.
 
+At **SentriLock** (2022–2025) I built the data and ML platform behind its IoT lockbox fleet: **50% lower cloud cost, 80% fewer failures, and 35% less downtime.**
+
 **[draketalley.ai](https://www.draketalley.ai)** · **[prismbase.ai](https://www.prismbase.ai)** · **[LinkedIn](https://www.linkedin.com/in/drake-talley)** · **[Medium](https://medium.com/@cdraket)**
 
 ### Featured work
