@@ -1,30 +1,24 @@
 # Drake Talley
 
-**Senior Data Scientist & AI/ML Engineer · Founder of [PrismBase AI](https://www.prismbase.ai)**
+Senior data scientist and AI/ML engineer. Founder of [PrismBase AI](https://www.prismbase.ai).
 
-I go by Drake. My full legal name is Chandler Drake Talley.
+Nine years in data, six-plus in DS/ML/AI. I ship production systems — pipelines, model training and serving, RAG, and multi-agent workflows — and I care whether you can trust the data and check the work.
 
-I design and ship production ML and AI systems: data pipelines, RAG and multi-agent architectures, time series and geospatial analytics, and the software around them. Nine years in data, six-plus in DS/ML/AI. Based in Atlanta. Open to remote contract and full-time roles.
+**[draketalley.ai](https://www.draketalley.ai)** · **[prismbase.ai](https://www.prismbase.ai)** · **[LinkedIn](https://www.linkedin.com/in/drake-talley)** · **[Medium](https://medium.com/@cdraket)**
 
-### Sites
+### Featured work
 
-- Portfolio: [draketalley.ai](https://www.draketalley.ai)
-- Consulting: [prismbase.ai](https://www.prismbase.ai)
-- LinkedIn: [drake-talley](https://www.linkedin.com/in/drake-talley/)
-- Medium: [@cdraket](https://medium.com/@cdraket)
+- **[DocuMind](https://github.com/cdtalley/DocuMind)** — Local-first RAG with citation-grounded answers, dual corpora, and retrieval ablations. FastAPI + Chroma + Ollama.
+- **[Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio)** — Runnable multi-agent app on Google ADK (Gemini or local Ollama) with tool-grounded answers and a trace-replay UI.
+- **[PrismLens](https://github.com/cdtalley/PrismLens)** — Open-source RAG evaluation: hallucination rate, retrieval precision, citation accuracy. Runs locally.
+- **[MCP Connect Starter](https://github.com/cdtalley/mcp-connect-starter)** — Production-minded MCP server starter: read-only SQL, least-privilege scopes, PII redaction, audit logs.
+- **[Student-Prediction](https://github.com/cdtalley/Student-Prediction)** — Retention and lead-scoring platform (synthetic data): ensembles, FastAPI, Next.js dashboard.
+- **[AutoFlow](https://github.com/cdtalley/AutoFlow)** — Multi-agent inquiry automation with LangGraph, local inference, and an auditable control center.
 
-### Selected public work
+### Writing
 
-- [DocuMind](https://github.com/cdtalley/DocuMind) — local-first RAG for technical document libraries
-- [AutoFlow](https://github.com/cdtalley/AutoFlow) — LangGraph inquiry automation with an auditable operator console
-- [SentinelAI](https://github.com/cdtalley/SentinelAI) — real-time fraud scoring with SHAP and drift monitoring
-- [fraud-agent-orchestrator](https://github.com/cdtalley/fraud-agent-orchestrator) — governed multi-agent fraud triage
-- [Google-ADK-Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio) — runnable Google ADK multi-agent app
-- [Data-Science-Portfolio](https://github.com/cdtalley/Data-Science-Portfolio) — leakage-safe ML portfolio
+[The Model Wasn't Broken. The Features Were.](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485) — on data leakage and why "the model is fine" is often the wrong diagnosis.
 
-### Focus
+Based in the Atlanta area. Open to remote DS, AI/ML, data engineering, and forward-deployed roles.
+```
 
-- System design for production ML and data platforms
-- Trusted data, provenance, and evaluation
-- Time series, geospatial, and IoT-style monitoring
-- RAG, agents, and MLOps
