@@ -1,0 +1,12 @@
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+# Local data dumps
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+# OS
+.DS_Store
