@@ -1,6 +1,13 @@
 # Drake Talley
 
-Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM agents, RAG, machine learning, and the data pipelines under them, from discovery through handoff. 9 years in data, 6+ in data science and AI.
+Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM agents, RAG, machine learning, and the data pipelines under them, from discovery through handoff. I focus on AI that companies can trust: traceable data and lineage, models and agents that are monitored and evaluated after launch, and enough of the underlying math to know when a metric is lying. 9 years in data, 6+ in data science and AI.
+
+## How I think
+
+- **Leakage is a data-lineage problem.** A feature computed after the outcome makes offline scores meaningless. In [pit-feature-store](https://github.com/cdtalley/pit-feature-store) a leaky join scores 0.971 AUC offline and 0.501 in serving; joining on event and arrival time gives 0.825 in both.
+- **A p-value is not a retraining policy.** On large samples, KS tests flag drift that doesn't matter. [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) gates retraining on confidence intervals for the performance change: 0 false alarms in 1,055 days, against 345 from p-values alone.
+- **Measure the judge before trusting it.** LLM-as-judge scores are calibrated against labeled cases before [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) lets them gate a release.
+- **Governed by construction.** LLM-written SQL is parsed and allowlisted before it runs on a read-only connection ([governed-text2sql](https://github.com/cdtalley/governed-text2sql)).
 
 [draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · [PrismBase AI](https://www.prismbase.ai)
 
