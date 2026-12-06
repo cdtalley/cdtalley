@@ -4,7 +4,7 @@ Senior Data Scientist and AI/ML Engineer in Atlanta. I build production ML and L
 
 **Enterprise end clients, through Infosys (2022 to 2024):** Morgan Stanley · U.S. Bank · Wells Fargo · Verizon · Lumen
 
-[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · drake.talley.ai@gmail.com
+[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · [GitHub](https://github.com/cdtalley)
 
 ## Client work
 
