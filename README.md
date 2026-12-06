@@ -26,6 +26,7 @@ I build production ML and LLM systems end to end: the data pipelines under them,
 | **[Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio)** | Multi-agent app on Google ADK (Gemini or local Ollama): tool-grounded answers, least-privilege tool partitions, and golden-trajectory evals in CI. |
 | **[leakage-audit](https://github.com/cdtalley/leakage-audit)** | Library and CLI that flags target, temporal and post-outcome leakage in tabular data, built from the churn-model incident above. |
 | **[iot-incident-agent](https://github.com/cdtalley/iot-incident-agent)** | Seasonal and workload-aware anomaly detection for IoT telemetry, a tool-grounded triage agent and a synthetic-fleet benchmark. |
+| **[Student-Prediction](https://github.com/cdtalley/Student-Prediction)** | Lead scoring and student retention on synthetic enrollment data. Audited, found post-outcome features and resampling before the split, fixed both and published the before and after numbers (lead AUC 1.000 to 0.78, retention 0.83 to 0.74). |
 | **[PrismLens](https://github.com/cdtalley/PrismLens)** | RAG evaluation CLI: claim-level hallucination rate, retrieval precision and citation accuracy with LLM-as-judge, runs locally. |
 | **[MCP Connect Starter](https://github.com/cdtalley/mcp-connect-starter)** | MCP server starter with read-only SQL enforced twice, per-tool scopes, PII redaction and audit logs. |
 
