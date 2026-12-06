@@ -4,9 +4,9 @@ Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM 
 
 ## How I think
 
-- **Leakage is a data-lineage problem.** A feature computed after the outcome makes offline scores meaningless. In [pit-feature-store](https://github.com/cdtalley/pit-feature-store) a leaky join scores 0.971 AUC offline and 0.501 in serving; joining on event and arrival time gives 0.825 in both.
-- **A p-value is not a retraining policy.** On large samples, KS tests flag drift that doesn't matter. [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) gates retraining on confidence intervals for the performance change: 0 false alarms in 1,055 days, against 345 from p-values alone.
-- **Measure the judge before trusting it.** LLM-as-judge scores are calibrated against labeled cases before [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) lets them gate a release.
+- **Leakage is a data-lineage problem.** A feature computed after the outcome makes offline scores meaningless. In [pit-feature-store](https://github.com/cdtalley/pit-feature-store) a leaky join scores 0.971 AUC offline and 0.501 in serving; joining on event and arrival time gives 0.825 in both (synthetic data).
+- **Statistical significance is not practical significance.** A KS test on thousands of rows a day flags shifts too small to matter, including normal weekday cycles. [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) adds Bonferroni correction and an effect-size floor: 0 false alarms in 1,055 monitored days, against 345 from p-values alone (synthetic fleet).
+- **Measure the judge before trusting it.** An uncalibrated LLM judge is an unvalidated model in the release path. [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) picks its threshold on one labeled split and reports Cohen's kappa on the other, because raw agreement doesn't correct for chance.
 - **Governed by construction.** LLM-written SQL is parsed and allowlisted before it runs on a read-only connection ([governed-text2sql](https://github.com/cdtalley/governed-text2sql)).
 
 [draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [Medium](https://medium.com/@cdraket) · [PrismBase AI](https://www.prismbase.ai)
