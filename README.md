@@ -49,4 +49,4 @@ Also: [Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio), 
 
 Python, SQL, PySpark, XGBoost, LightGBM, PyTorch, SHAP · LangGraph, LangChain, Google ADK, MCP, Ollama · Databricks, Spark, Kafka, BigQuery, PostgreSQL · Vertex AI Pipelines, Azure ML, Docker, GitHub Actions, FastAPI
 
-Open to senior data science and AI/ML engineering roles, and contract work through [PrismBase AI](https://www.prismbase.ai).
+Open to senior data science and AI/ML engineering roles, and contract work through [PrismBase AI](https://www.prismbase.ai). Follow this profile for new systems and write-ups.
