@@ -8,12 +8,12 @@ Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM 
 
 | Capability | Production work | Result |
 |---|---|---|
-| **LLM and RAG systems** | RAG document search over millions of financial documents in a regulated bank, with chunking and retrieval depth tuned against a labeled query set | Millions of documents searchable |
-| **AI agents** | A multimodal Google ADK agent that turns field text, speech and photos into structured well records, built as sole engineer | Engineering complete, deploying on GCP |
-| **Fraud and risk ML** | Fraud models moved from SAS to Python on Spark and Databricks under federal security requirements; bank fraud models on a live payment scoring path | Detection accuracy up 30% on 20 TB+ |
-| **Real-time monitoring** | A live LC-MS instrument fleet monitor scoring health from rolling TIC CV% and intensity, with raw-file replay | Built in about a month |
-| **Predictive ML that survives production** | A churn model stalled on a "not enough data" verdict: found the target leak and rebuilt prediction-time features ([write-up](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485)) | 0.81 test AUC |
-| **IoT and telemetry analytics** | Network, telemetry and hardware models feeding monthly chaos-engineering reports and the executive briefing; led an 8-person offshore team | Infrastructure resilience reporting |
+| **LLM and RAG systems** | RAG document search over millions of financial documents in a regulated bank, with chunking and retrieval depth tuned against a labeled query set (Morgan Stanley, via Infosys) | Millions of documents searchable |
+| **AI agents** | A multimodal Google ADK agent that turns field text, speech and photos into structured well records, built as sole engineer (oil and gas operator, PrismBase AI) | Engineering complete, deploying on GCP |
+| **Fraud and risk ML** | Fraud models moved from SAS to Python on Spark and Databricks under federal security requirements; bank fraud models on a live payment scoring path (CyberData federal program; U.S. Bank, via Infosys) | Detection accuracy up 30% on 20 TB+ |
+| **Real-time monitoring** | A live LC-MS instrument fleet monitor scoring health from rolling TIC CV% and intensity, with raw-file replay (biotech client, PrismBase AI) | Built in about a month |
+| **Predictive ML that survives production** | A churn model stalled on a "not enough data" verdict: found the target leak and rebuilt prediction-time features (higher-education client, PrismBase AI; [write-up](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485)) | 0.81 test AUC |
+| **IoT and telemetry analytics** | Network, telemetry and hardware models feeding monthly chaos-engineering reports and the executive briefing; led an 8-person offshore team (Verizon, via Infosys). Also fulfillment-risk models for Lumen and analytics QC for Wells Fargo | Infrastructure resilience reporting |
 
 Industries: finance and banking, telecom, federal, biotech, energy, higher education, real estate tech.
 
