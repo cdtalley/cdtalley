@@ -20,5 +20,3 @@ Nine years in data, six-plus in DS/ML/AI. I ship production systems — pipeline
 [The Model Wasn't Broken. The Features Were.](https://medium.com/@cdraket/the-model-wasnt-broken-the-features-were-ee15ec1ce485) — on data leakage and why "the model is fine" is often the wrong diagnosis.
 
 Based in the Atlanta area. Open to remote DS, AI/ML, data engineering, and forward-deployed roles.
-```
-
