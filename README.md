@@ -1,6 +1,14 @@
 # Drake Talley
 
-Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM agents, RAG, machine learning, and the data pipelines under them, from discovery through handoff. I focus on AI that companies can trust: traceable data and lineage, models and agents that are monitored and evaluated after launch, and enough of the underlying math to know when a metric is lying. 9 years in data, 6+ in data science and AI.
+Senior Data Scientist & AI/ML Engineer. Founder & Principal AI Engineer, [PrismBase AI](https://prismbase.ai). Atlanta, remote.
+
+I build production AI end to end: LLM agents, RAG, machine learning, and the data under it, with trusted data sources and provenance. Shipped systems are judged on production metrics: detection accuracy, retrieval quality, and monitoring operators can act on. 9 years in data, 6+ in data science and AI.
+
+- +30% fraud detection accuracy on a 20 TB+ federal environment (SAS to Python on Spark/Databricks)
+- RAG over millions of financial documents for a Fortune 500 bank
+- Real-time monitoring for a biotech client's LC-MS instrument fleet, built in about a month
+
+[LinkedIn](https://www.linkedin.com/in/drake-talley) · [PrismBase AI](https://prismbase.ai)
 
 ## How I think
 
@@ -8,8 +16,6 @@ Senior Data Scientist and AI/ML Engineer. I build production AI end to end: LLM 
 - **Statistical significance is not practical significance.** A KS test on thousands of rows a day flags shifts too small to matter, including normal weekday cycles. [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) adds Bonferroni correction and an effect-size floor: 0 false alarms in 1,055 monitored days, against 345 from p-values alone (synthetic fleet).
 - **Measure the judge before trusting it.** An uncalibrated LLM judge is an unvalidated model in the release path. [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) picks its threshold on one labeled split and reports Cohen's kappa on the other, because raw agreement doesn't correct for chance.
 - **Governed by construction.** LLM-written SQL is parsed and allowlisted before it runs on a read-only connection ([governed-text2sql](https://github.com/cdtalley/governed-text2sql)).
-
-[draketalley.ai](https://www.draketalley.ai) · [LinkedIn](https://www.linkedin.com/in/drake-talley) · [X](https://x.com/DrakeTalleyAI) · [Medium](https://medium.com/@cdraket) · [PrismBase AI](https://www.prismbase.ai)
 
 ## What I build
 
