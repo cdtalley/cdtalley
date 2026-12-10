@@ -1,6 +1,6 @@
 # Drake Talley
 
-Senior Data Scientist & AI/ML Engineer. Founder & Principal AI Engineer, [PrismBase AI](https://prismbase.ai). Atlanta, remote.
+Senior Data Scientist & Applied AI Engineer. Founder & Principal AI Engineer, [PrismBase AI](https://prismbase.ai). Atlanta, remote.
 
 I build production AI end to end: LLM agents, RAG, machine learning, and the data under it, with trusted data sources and provenance. Shipped systems are judged on production metrics: detection accuracy, retrieval quality, and monitoring operators can act on. 9 years in data, 6+ in data science and AI.
 
@@ -15,7 +15,7 @@ I build production AI end to end: LLM agents, RAG, machine learning, and the dat
 - **Leakage is a data-lineage problem.** A feature computed after the outcome makes offline scores meaningless. In [pit-feature-store](https://github.com/cdtalley/pit-feature-store) a leaky join scores 0.971 AUC offline and 0.501 in serving; joining on event and arrival time gives 0.825 in both (synthetic data).
 - **Statistical significance is not practical significance.** A KS test on thousands of rows a day flags shifts too small to matter, including normal weekday cycles. [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) adds Bonferroni correction and an effect-size floor: 0 false alarms in 1,055 monitored days, against 345 from p-values alone (synthetic fleet).
 - **Measure the judge before trusting it.** An uncalibrated LLM judge is an unvalidated model in the release path. [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) picks its threshold on one labeled split and reports Cohen's kappa on the other, because raw agreement doesn't correct for chance.
-- **Governed by construction.** LLM-written SQL is parsed and allowlisted before it runs on a read-only connection ([governed-text2sql](https://github.com/cdtalley/governed-text2sql)).
+- **Guardrails before execution.** LLM-written SQL is parsed and allowlisted before it runs on a read-only connection ([governed-text2sql](https://github.com/cdtalley/governed-text2sql)).
 
 ## What I build
 
