@@ -48,6 +48,10 @@ Open-source builds. Every number below comes from synthetic data, mock providers
 | [Student-Prediction](https://github.com/cdtalley/Student-Prediction) | Retention and lead scoring with a published leakage fix | Lead AUC 1.000 to 0.78 after the fix |
 | [DocuMind](https://github.com/cdtalley/DocuMind) | Local-first RAG on FastAPI, Chroma and Ollama with enforced citations | 53 tests, 21 RAG regression cases |
 | [iot-incident-agent](https://github.com/cdtalley/iot-incident-agent) | Workload-aware anomaly detection and a triage agent for device telemetry | 30 of 30 faults, 0 false alarms |
+| [FieldBrief](https://github.com/cdtalley/FieldBrief) | Forward-deployed demo: messy utility telemetry to cited, guarded field briefs, with human approval on the one write tool | 20 of 20 planted incidents detected; 20-case golden set with a CI gate |
+| [crm-score-push](https://github.com/cdtalley/crm-score-push) | Forward-deployed case study: score data contract, CRM upsert and rollout runbook for student risk scores | 48 contacts upserted, 0 contract rejections, 33 tasks opened |
+| [rag-retrieval-eval](https://github.com/cdtalley/rag-retrieval-eval) | BM25 vs dense vs hybrid retrieval scored with recall@k, MRR and nDCG@k, plus cite-or-refuse grounding | Hybrid MRR 1.000 vs 0.952 for BM25 on 21 labeled queries |
+| [commerce-marts-dbt](https://github.com/cdtalley/commerce-marts-dbt) | dbt staging and marts with tests, Snowflake Terraform and a DuckDB path for CI | dbt build and terraform validate pass in CI, no Snowflake account needed |
 
 Also: [Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio), [PrismLens](https://github.com/cdtalley/PrismLens), [mcp-connect-starter](https://github.com/cdtalley/mcp-connect-starter).
 
