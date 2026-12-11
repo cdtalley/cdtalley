@@ -38,20 +38,20 @@ Open-source builds. Every number below comes from synthetic data, mock providers
 
 | Repo | What it does | Measured result (synthetic) |
 |---|---|---|
-| [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) | CI gate for tool-using agents: golden tool-call checks plus a calibrated LLM judge | 3 of 3 simulated regressions caught |
-| [pit-feature-store](https://github.com/cdtalley/pit-feature-store) | Point-in-time joins on event and arrival time, with a training-serving skew detector | Leaky join 0.971 offline vs 0.501 served; point-in-time 0.825 both |
-| [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) | Drift detection, shadow scoring and a confidence-interval promotion gate | 0 false alarms in 1,055 days; p-value-only KS raised 345 |
-| [llm-gateway](https://github.com/cdtalley/llm-gateway) | Cost routing, semantic cache, PII redaction and provider failover in front of LLM APIs | Outage success 8.2% without breaker, 98.7% with it |
-| [governed-text2sql](https://github.com/cdtalley/governed-text2sql) | LLM-written SQL parsed, allowlisted and run on a read-only connection | 0 of 66 injection attempts caused harm |
-| [predictive-maintenance-dispatch](https://github.com/cdtalley/predictive-maintenance-dispatch) | Remaining-useful-life model feeding a Google ADK dispatch agent | 99.8% of work orders carried the right skill |
-| [leakage-audit](https://github.com/cdtalley/leakage-audit) | Library and CLI for target, temporal and post-outcome leakage | 4 of 4 planted leaks, 0 false alarms |
+| [agent-eval-harness](https://github.com/cdtalley/agent-eval-harness) · [live demo](https://agent-eval-harness-lemon.vercel.app) | CI gate for tool-using agents: golden tool-call checks plus a calibrated LLM judge | 3 of 3 simulated regressions caught |
+| [pit-feature-store](https://github.com/cdtalley/pit-feature-store) · [live demo](https://pit-feature-store.vercel.app) | Point-in-time joins on event and arrival time, with a training-serving skew detector | Leaky join 0.971 offline vs 0.501 served; point-in-time 0.825 both |
+| [drift-to-retrain](https://github.com/cdtalley/drift-to-retrain) · [live demo](https://drift-to-retrain.vercel.app) | Drift detection, shadow scoring and a confidence-interval promotion gate | 0 false alarms in 1,055 days; p-value-only KS raised 345 |
+| [llm-gateway](https://github.com/cdtalley/llm-gateway) · [live demo](https://llm-gateway-dusky.vercel.app) | Cost routing, semantic cache, PII redaction and provider failover in front of LLM APIs | Outage success 8.2% without breaker, 98.7% with it |
+| [governed-text2sql](https://github.com/cdtalley/governed-text2sql) · [live demo](https://governed-text2sql.vercel.app) | LLM-written SQL parsed, allowlisted and run on a read-only connection | 0 of 66 injection attempts caused harm |
+| [predictive-maintenance-dispatch](https://github.com/cdtalley/predictive-maintenance-dispatch) · [live demo](https://predictive-maintenance-dispatch.vercel.app) | Remaining-useful-life model feeding a Google ADK dispatch agent | 99.8% of work orders carried the right skill |
+| [leakage-audit](https://github.com/cdtalley/leakage-audit) · [live demo](https://leakage-audit-eight.vercel.app) | Library and CLI for target, temporal and post-outcome leakage | 4 of 4 planted leaks, 0 false alarms |
 | [Student-Prediction](https://github.com/cdtalley/Student-Prediction) | Retention and lead scoring with a published leakage fix | Lead AUC 1.000 to 0.78 after the fix |
 | [DocuMind](https://github.com/cdtalley/DocuMind) | Local-first RAG on FastAPI, Chroma and Ollama with enforced citations | 53 tests, 21 RAG regression cases |
-| [iot-incident-agent](https://github.com/cdtalley/iot-incident-agent) | Workload-aware anomaly detection and a triage agent for device telemetry | 30 of 30 faults, 0 false alarms |
-| [FieldBrief](https://github.com/cdtalley/FieldBrief) | Forward-deployed demo: messy utility telemetry to cited, guarded field briefs, with human approval on the one write tool | 20 of 20 planted incidents detected; 20-case golden set with a CI gate |
-| [crm-score-push](https://github.com/cdtalley/crm-score-push) | Forward-deployed case study: score data contract, CRM upsert and rollout runbook for student risk scores | 48 contacts upserted, 0 contract rejections, 33 tasks opened |
-| [rag-retrieval-eval](https://github.com/cdtalley/rag-retrieval-eval) | BM25 vs dense vs hybrid retrieval scored with recall@k, MRR and nDCG@k, plus cite-or-refuse grounding | Hybrid MRR 1.000 vs 0.952 for BM25 on 21 labeled queries |
-| [commerce-marts-dbt](https://github.com/cdtalley/commerce-marts-dbt) | dbt staging and marts with tests, Snowflake Terraform and a DuckDB path for CI | dbt build and terraform validate pass in CI, no Snowflake account needed |
+| [iot-incident-agent](https://github.com/cdtalley/iot-incident-agent) · [live demo](https://iot-incident-agent.vercel.app) | Workload-aware anomaly detection and a triage agent for device telemetry | 30 of 30 faults, 0 false alarms |
+| [FieldBrief](https://github.com/cdtalley/FieldBrief) · [live demo](https://drake-talley-fieldbrief.vercel.app) | Forward-deployed demo: messy utility telemetry to cited, guarded field briefs, with human approval on the one write tool | 20 of 20 planted incidents detected; 20-case golden set with a CI gate |
+| [crm-score-push](https://github.com/cdtalley/crm-score-push) · [live demo](https://crm-score-push.vercel.app) | Forward-deployed case study: score data contract, CRM upsert and rollout runbook for student risk scores | 48 contacts upserted, 0 contract rejections, 33 tasks opened |
+| [rag-retrieval-eval](https://github.com/cdtalley/rag-retrieval-eval) · [live demo](https://rag-retrieval-eval.vercel.app) | BM25 vs dense vs hybrid retrieval scored with recall@k, MRR and nDCG@k, plus cite-or-refuse grounding | Hybrid MRR 1.000 vs 0.952 for BM25 on 21 labeled queries |
+| [commerce-marts-dbt](https://github.com/cdtalley/commerce-marts-dbt) · [live demo](https://commerce-marts-dbt.vercel.app) | dbt staging and marts with tests, Snowflake Terraform and a DuckDB path for CI | dbt build and terraform validate pass in CI, no Snowflake account needed |
 
 Also: [Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio), [PrismLens](https://github.com/cdtalley/PrismLens), [mcp-connect-starter](https://github.com/cdtalley/mcp-connect-starter).
 
