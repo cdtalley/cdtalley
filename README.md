@@ -47,12 +47,13 @@ Open-source builds. Every number below comes from synthetic data, mock providers
 | [llm-gateway](https://github.com/cdtalley/llm-gateway) · [live demo](https://llm-gateway-dusky.vercel.app) | Cost routing, semantic cache, PII redaction and provider failover in front of LLM APIs | Outage success 8.2% without breaker, 98.7% with it |
 | [predictive-maintenance-dispatch](https://github.com/cdtalley/predictive-maintenance-dispatch) · [live demo](https://predictive-maintenance-dispatch.vercel.app) | Remaining-useful-life model feeding a Google ADK dispatch agent | 99.8% of work orders carried the right skill |
 | [DocuMind](https://github.com/cdtalley/DocuMind) | Local-first RAG on FastAPI, Chroma and Ollama with enforced citations | 53 tests, 21 RAG regression cases |
+| [Student-Prediction](https://github.com/cdtalley/Student-Prediction) | Retention and lead scoring with a published leakage fix | Lead AUC 1.000 to 0.78 after the fix |
 | [iot-incident-agent](https://github.com/cdtalley/iot-incident-agent) · [live demo](https://iot-incident-agent.vercel.app) | Workload-aware anomaly detection and a triage agent for device telemetry | 30 of 30 faults, 0 false alarms |
 | [crm-score-push](https://github.com/cdtalley/crm-score-push) · [live demo](https://crm-score-push.vercel.app) | Forward-deployed case study: score data contract, CRM upsert and rollout runbook for student risk scores | 48 contacts upserted, 0 contract rejections, 33 tasks opened |
 | [rag-retrieval-eval](https://github.com/cdtalley/rag-retrieval-eval) · [live demo](https://rag-retrieval-eval.vercel.app) | BM25 vs dense MiniLM vs hybrid on a synthetic corpus that includes superseded drafts | Hybrid MRR 0.750, dense 0.725, BM25 0.650 on 30 queries. Adversarial MRR about 0.38 to 0.44 |
 | [commerce-marts-dbt](https://github.com/cdtalley/commerce-marts-dbt) · [live demo](https://commerce-marts-dbt.vercel.app) | dbt staging and marts with tests, Snowflake Terraform and a DuckDB path for CI | dbt build and terraform validate pass in CI, no Snowflake account needed |
 
-Also: [Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio), [mcp-connect-starter](https://github.com/cdtalley/mcp-connect-starter).
+Also: [Google ADK Portfolio](https://github.com/cdtalley/Google-ADK-Portfolio), [PrismLens](https://github.com/cdtalley/PrismLens), [mcp-connect-starter](https://github.com/cdtalley/mcp-connect-starter).
 
 ## Stack
 
