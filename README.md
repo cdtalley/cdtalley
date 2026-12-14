@@ -2,7 +2,7 @@
 
 Founder & Principal AI Engineer @ [prismbase.ai](https://prismbase.ai) | AI Engineer & Forward Deployed Engineer | LLM agents, RAG and evals in production. Atlanta.
 
-I build production AI end to end: LLM agents, RAG, machine learning, and the data under it, with trusted data sources and provenance. Shipped systems are judged on production metrics: detection accuracy, retrieval quality, and monitoring operators can act on. 9 years in data, 6+ in data science and AI.
+I build production AI end to end: LLM agents, RAG, machine learning, and the data under it, with trusted data sources and provenance. Shipped systems are judged on production metrics: detection accuracy, retrieval quality, and monitoring operators can act on. 10 years in data, 6+ in data science and AI.
 
 - +30% fraud detection accuracy on a 20 TB+ federal environment (SAS to Python on Spark/Databricks)
 - RAG over millions of financial documents for a Fortune 500 bank
